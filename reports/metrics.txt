@@ -1,0 +1,17 @@
+Threshold : 0.57
+ROC-AUC   : 0.8269
+PR-AUC    : 0.4237
+
+              precision    recall  f1-score   support
+
+ No Diabetes       0.94      0.77      0.85     43667
+    Diabetes       0.34      0.72      0.46      7069
+
+    accuracy                           0.76     50736
+   macro avg       0.64      0.74      0.65     50736
+weighted avg       0.86      0.76      0.79     50736
+
+
+Confusion Matrix:
+[[33620 10047]
+ [ 1983  5086]]
